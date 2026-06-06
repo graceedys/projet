@@ -1,0 +1,13 @@
+SET FOREIGN_KEY_CHECKS=0;
+TRUNCATE TABLE case_parties;
+TRUNCATE TABLE case_documents;
+TRUNCATE TABLE hearings;
+TRUNCATE TABLE workflow_transitions;
+TRUNCATE TABLE court_cases;
+TRUNCATE TABLE people;
+TRUNCATE TABLE users;
+TRUNCATE TABLE procedure_types;
+TRUNCATE TABLE legal_matters;
+TRUNCATE TABLE chambers;
+TRUNCATE TABLE audit_logs;
+SET FOREIGN_KEY_CHECKS=1;

@@ -1,0 +1,117 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@import 'select2/dist/css/select2.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   COUR SUPRÊME — GLOBAL
+========================================================= */
+
+body {
+    background: #f5f7fb;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar {
+    background: linear-gradient(90deg, #0d6efd, #198754);
+}
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0dcaf0);
+    border: none;
+}
+
+/* =========================================================
+   WORKFLOW
+========================================================= */
+
+.workflow-step {
+    padding: 12px;
+    border-left: 4px solid #0d6efd;
+    background: #fff;
+    margin-bottom: 10px;
+}
+
+.workflow-step.completed {
+    border-left-color: #198754;
+}
+
+.workflow-step.pending {
+    border-left-color: #ffc107;
+}
+
+/* =========================================================
+   ALERTES
+========================================================= */
+
+.alert-intelligent {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+.cs-pagination-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    border-top: 1px solid #dee2e6;
+    background: white;
+}
+
+.cs-pagination .pagination {
+    margin: 0;
+    gap: 4px;
+}
+
+.cs-pagination .page-link {
+    border-radius: 8px;
+    min-width: 36px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+}
+
+.cs-pagination .page-item.active .page-link {
+    background: #0b5ed7;
+    border-color: #0b5ed7;
+    color: white;
+}
+
+.cs-user-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #006b3f, #fcd116);
+    color: white;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,.18);
+    border: 2px solid white;
+}

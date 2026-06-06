@@ -1,0 +1,13 @@
+erDiagram
+    roles ||--o{ users : has
+    chambers ||--o{ court_cases : contains
+    legal_matters ||--o{ court_cases : classifies
+    procedure_types ||--o{ court_cases : classifies
+    users ||--o{ court_cases : reporting_judge
+    users ||--o{ court_cases : prosecutor
+    court_cases ||--o{ case_parties : has
+    people ||--o{ case_parties : identified_by
+    court_cases ||--o{ case_documents : stores
+    court_cases ||--o{ hearings : schedules
+    court_cases ||--o{ workflow_transitions : tracks
+    court_cases ||--o{ audit_logs : audits
